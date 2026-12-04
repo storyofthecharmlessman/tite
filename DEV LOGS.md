@@ -2,6 +2,9 @@
 
 ## 2026-12-04 — Layout, reports, budget, and appearance
 
+- Refined glass styling across cards, navigation, dialogs, buttons, inputs, and upload controls. Added adjustable card opacity and a pointer-following hover light.
+- Added per-card height choices: Auto, 260, 360, 480, and 600 px. Height choices save in local storage and `.tite` backups.
+- Replaced plain appearance checkboxes with switch controls and the native image picker with a styled upload tile.
 - Added Small, Medium, and Wide card size presets. Card order, size, hidden state, and colors save with settings.
 - Improved drag placement with a visible target and moving neighboring cards; controls work with pointer input on desktop and mobile.
 - Added a separate Week, Month, Year, or Date range filter for the Income, Expenses, and Debt total panels. Descriptions are optional for income and expense records.
