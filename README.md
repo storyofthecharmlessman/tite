@@ -1,4 +1,3 @@
-[Uploading README.md…]()
 # TITE
 
 TITE is a single-file personal money tracker. It runs in the browser from `index.html` and stores data on the current device.
@@ -25,4 +24,3 @@ The `.tite` format is encoded JSON, not encrypted. Keep backups somewhere privat
 
 - `index.html` — complete app: markup, styles, and JavaScript.
 - `DEV LOGS.md` — short record of features and implementation changes.
-- `feedback.md` — product feedback used to guide updates.
